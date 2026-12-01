@@ -3,7 +3,7 @@ title: "VPC Trivia Night"
 date: 2026-11-26
 location: "RHNH Atrium"
 summary: "Trivia"
-cover: "HalloweenGroupPic.jpg"
+cover: "01.jpg"
 tags: ["Networking", "Social"]
 draft: false
 ---
